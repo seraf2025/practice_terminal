@@ -1,9 +1,7 @@
 #include "Terminal.h"
-
 #include "PostponedFile.h"
 #include "SingleLineFile.h"
 #include "MultiLineFile.h"
-
 #include <iostream>
 #include <sstream>
 

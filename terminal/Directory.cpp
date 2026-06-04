@@ -1,7 +1,8 @@
 #include "Directory.h"
 #include <iostream>
 
-Directory::Directory(const std::string& name, Directory* parent)
+Directory::Directory(const std::string& name, 
+    Directory* parent)
     : Entry(name), parent(parent) {
 }
 

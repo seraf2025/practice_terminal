@@ -1,5 +1,4 @@
 #pragma once
-
 #include "Entry.h"
 #include <vector>
 
@@ -9,7 +8,8 @@ private:
     Directory* parent;
 
 public:
-    Directory(const std::string& name, Directory* parent = nullptr);
+    Directory(const std::string& name,
+        Directory* parent = nullptr);
     ~Directory();
 
     void add(Entry* entry);
